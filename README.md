@@ -1,36 +1,55 @@
 # 🦍 Gorilla King Barber Club
 
-[![Status](https://img.shields.io/badge/status-ativo-2ea44f)](#)
+[![Online](https://img.shields.io/badge/online-netlify-00c537?logo=netlify&logoColor=white)](https://gorillabarber.netlify.app/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](#)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)](#)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](#)
 [![License](https://img.shields.io/badge/license-MIT-blue)](#)
 
 > **Estilo de rei não se improvisa.**  
-> Site institucional de uma barbearia premium em Fortaleza, CE — feito para marcar presença online com a mesma força que marca presença na cadeira.
+> Site institucional da sua barbearia premium em Fortaleza, CE — com a mesma força que você deixa na cadeira.
 
 ---
 
-## ✨ Sobre
+## ✨ Sobre o projeto
 
-A **Gorilla King Barber Club** não é uma barbearia comum. A identidade visual aposta na força do gorila como símbolo de confiança, estilo e cuidado com a aparência. O site traduz essa personalidade em uma experiência digital direta, impactante e fácil de navegar — pensada para quem quer marcar um corte, conferir os serviços ou simplesmente conhecer a casa.
+Este repositório contém o site da **Gorilla King Barber Club**, sua barbearia em Fortaleza, CE. Uma única página autossuficiente, sem build e sem dependências externas, pronta para abrir direto no navegador ou publicar no Netlify.
 
-Este repositório contém o site completo: uma única página autossuficiente, sem build, sem dependências, pronta para abrir em qualquer navegador.
+O site entrega:
 
----
-
-## 🎯 Funcionalidades
-
-- **Hero com contadores animados** — cortes entregues, nota dos clientes e barbeiros na casa, disparados ao entrar na tela
-- **Catálogo de serviços** — Social, Degradê, Barba, Sobrancelha, Pigmento, Infantil, Reflexo + corte, Luzes + corte e Nevou + corte
-- **Galeria de trabalho** com cortes realizados
-- **Horários e informações da casa**
-- **Agendamento direto** via chat da InBarber e botão de WhatsApp
-- **Menu fixo** com scroll suave entre seções
-- **Efeito tilt** (inclinável) nos cards de serviço ao passar o mouse
-- **Animações de revelação** ao scroll (Intersection Observer)
+- **Hero com contadores animados** — cortes entregues, nota dos clientes e barbeiros na casa
+- **Catálogo completo de serviços** com preços e descrições
+- **Diferenciais da casa** — consulta rápida, navalha e máquina calibradas, produtos de finalização inclusos
+- **Horários de funcionamento** por dia da semana
+- **Agendamento direto** pelo chat da InBarber e WhatsApp
+- **Efeito tilt** nos cards de serviço e animações de revelação ao scroll
 - **Design 100% responsivo** — celular, tablet e desktop
-- **Links diretos** para WhatsApp e Instagram da casa
+
+---
+
+## 🎯 Serviços no site
+
+| # | Serviço | Preço | Descrição |
+|---|---|---|---|
+| 01 | Social | R$ 20 / sessão | Corte clássico alinhado na tesoura e máquina, acabamento na navalha. |
+| 02 | Degradê | R$ 25 / sessão | Fade navalhado com transição limpa, do baixo ao topo. |
+| 03 | Barba | R$ 15 / sessão | Toalha quente, contorno na navalha e hidratação para fechar o visual. |
+| 04 | Sobrancelha | R$ 5 / sessão | Acabamento fino na navalha para fechar o rosto sem exagero. |
+| 05 | Pigmento | R$ 15 / sessão | Disfarce de falhas e uniformização da barba ou do cabelo. |
+| 06 | Infantil | R$ 20 / sessão | Corte para os pequenos, com toda a paciência que a idade pede. |
+| 07 | Reflexo + Corte | R$ 80 / sessão | Mechas de contraste combinadas com o corte na mesma sessão. |
+| 08 | Luzes + Corte | R$ 70 / sessão | Clareamento em mechas finas para um efeito mais natural, com corte incluso. |
+| 09 | Nevou + Corte | R$ 80 / sessão | Descoloração total para quem quer mudar de vez, com corte incluso. |
+
+---
+
+## 🏆 Destaques da página
+
+- **2.400+** cortes entregues
+- **4.9** nota dos clientes
+- **2** barbeiros na casa
+- Funcionamento de terça a domingo, com segunda fechada
+- Sem fila, com hora marcada — confirmação na hora e lembrete antes da vez
 
 ---
 
@@ -50,7 +69,7 @@ Tudo em um único arquivo `index.html`, autossuficiente:
 
 ## 🚀 Como rodar
 
-Não há instalação, não há build. Basta abrir o arquivo no navegador:
+Não há instalação nem build. Basta abrir o arquivo no navegador:
 
 ```bash
 # macOS / Linux
@@ -60,18 +79,20 @@ open index.html
 start index.html
 ```
 
-Ou arraste o arquivo `index.html` para qualquer navegador moderno (Chrome, Firefox, Edge, Safari).
+Ou arraste o arquivo `index.html` para qualquer navegador moderno.
 
-Se preferir servir via HTTP local (útil para testar links e caminhos):
+Para testar via HTTP local:
 
 ```bash
 python -m http.server 8000
 # depois acesse http://localhost:8000
 ```
 
+O site já está publicado em: https://gorillabarber.netlify.app/
+
 ---
 
-## 📁 Estrutura do projeto
+## 📁 Estrutura
 
 ```text
 gorilla-king-barber/
@@ -82,13 +103,13 @@ gorilla-king-barber/
 
 ## 🎨 Personalização
 
-Quer adaptar para outra barbearia ou outro estilo? Os pontos principais estão no próprio `index.html`:
+No próprio `index.html` você ajusta:
 
-- **Cores e variáveis** — edite o bloco `:root { ... }` no `<style>`
+- **Cores e variáveis** — bloco `:root { ... }` no `<style>`
 - **Textos e seções** — edite diretamente no HTML
-- **Serviços** — adicione ou remova cards dentro de `.service-grid`
-- **Imagens** — substitua os Data URIs por arquivos locais em uma pasta `img/` e ajuste os `src`
-- **Agendamento** — troque o link da InBarber e do WhatsApp pelos seus
+- **Serviços e preços** — adicione ou remova cards dentro de `.service-grid`
+- **Imagens** — substitua os Data URIs por arquivos locais e ajuste os `src`
+- **Agendamento** — troque o link do chat InBarber e do WhatsApp pelos seus
 
 ---
 
@@ -106,12 +127,13 @@ Sugestões de novos serviços, ajustes na galeria ou melhorias no layout são be
 
 ## 📄 Licença
 
-Este projeto está sob a licença **MIT**. Consulte o arquivo `LICENSE` para mais detalhes.
+Este projeto está sob a licença **MIT**.
 
 ---
 
-## 👤 Autor
 
+## 👤 Autor
+Site da **Gorilla King Barber Club**, sua barbearia em Fortaleza, CE.
 Desenvolvido por **[Gielsson Martins]** — [gielssonsilva045@gmail.com](mailto:seu-email@exemplo.com)  
 
 
