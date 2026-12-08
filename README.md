@@ -112,8 +112,8 @@ Este projeto está sob a licença **MIT**. Consulte o arquivo `LICENSE` para mai
 
 ## 👤 Autor
 
-Desenvolvido por **[Seu Nome]** — [seu-email@exemplo.com](mailto:seu-email@exemplo.com)  
-Instagram: [@seu-perfil](https://instagram.com/seu-perfil)
+Desenvolvido por **[Gielsson Martins]** — [gielssonsilva045@gmail.com](mailto:seu-email@exemplo.com)  
+
 
 ---
 
