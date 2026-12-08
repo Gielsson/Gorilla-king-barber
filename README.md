@@ -134,6 +134,7 @@ Este projeto está sob a licença **MIT**.
 
 ## 👤 Autor
 Site da **Gorilla King Barber Club**, sua barbearia em Fortaleza, CE.
+
 Desenvolvido por **[Gielsson Martins]** — [gielssonsilva045@gmail.com](mailto:seu-email@exemplo.com)  
 
 
