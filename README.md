@@ -1,62 +1,68 @@
-# Gorilla King Barber Club
+# 🦍 Gorilla King Barber Club
 
-Site institucional da **Gorilla King Barber Club**, barbearia premium em Fortaleza, CE. Cortes de precisão, degradês, barba, sobrancelha e a tradicional recepção de uma casa que trata cada cliente como rei.
+[![Status](https://img.shields.io/badge/status-ativo-2ea44f)](#)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](#)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)](#)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](#)
+[![License](https://img.shields.io/badge/license-MIT-blue)](#)
 
-> "Estilo de rei não se improvisa."
-
-Site em uma única página com navegação por âncoras, contadores animados, galeria de trabalho e agendamento direto pelo chat da InBarber e WhatsApp.
+> **Estilo de rei não se improvisa.**  
+> Site institucional de uma barbearia premium em Fortaleza, CE — feito para marcar presença online com a mesma força que marca presença na cadeira.
 
 ---
 
-## Sobre
+## ✨ Sobre
 
-A Gorilla King Barber Club fica na Av. Presidente Castelo Branco, 2794 — Pirambu, Fortaleza, CE. Mais que cortar cabelo, a casa entende o formato do rosto, a textura do fio e o estilo de cada cliente antes de encostar a navalha.
+A **Gorilla King Barber Club** não é uma barbearia comum. A identidade visual aposta na força do gorila como símbolo de confiança, estilo e cuidado com a aparência. O site traduz essa personalidade em uma experiência digital direta, impactante e fácil de navegar — pensada para quem quer marcar um corte, conferir os serviços ou simplesmente conhecer a casa.
 
-O site reúne em uma única página:
+Este repositório contém o site completo: uma única página autossuficiente, sem build, sem dependências, pronta para abrir em qualquer navegador.
 
-- **Hero** com contadores animados (cortes entregues, nota dos clientes e barbeiros na casa)
-- **Serviços**: Social, Degradê, Barba, Sobrancelha, Pigmento, Infantil, Reflexo + corte, Luzes + corte e Nevou + corte
+---
+
+## 🎯 Funcionalidades
+
+- **Hero com contadores animados** — cortes entregues, nota dos clientes e barbeiros na casa, disparados ao entrar na tela
+- **Catálogo de serviços** — Social, Degradê, Barba, Sobrancelha, Pigmento, Infantil, Reflexo + corte, Luzes + corte e Nevou + corte
 - **Galeria de trabalho** com cortes realizados
-- **Horários** e informações da casa
-- **Agendamento** direto pelo chat da InBarber e botão de WhatsApp
+- **Horários e informações da casa**
+- **Agendamento direto** via chat da InBarber e botão de WhatsApp
+- **Menu fixo** com scroll suave entre seções
+- **Efeito tilt** (inclinável) nos cards de serviço ao passar o mouse
+- **Animações de revelação** ao scroll (Intersection Observer)
+- **Design 100% responsivo** — celular, tablet e desktop
+- **Links diretos** para WhatsApp e Instagram da casa
 
 ---
 
-## Funcionalidades
+## 🛠️ Tecnologias
 
-- Navegação por seções com menu fixo e scroll suave
-- Contadores animados que disparam ao aparecer na tela (Intersection Observer)
-- Efeito de inclinação (tilt) nos cards de serviço ao passar o mouse
-- Animações de revelação ao scroll nos elementos da página
-- Design responsivo para celular, tablet e desktop
-- Links diretos para WhatsApp e Instagram (@gorila.barber)
-- Agendamento externo via InBarber
+Tudo em um único arquivo `index.html`, autossuficiente:
 
----
-
-## Tecnologias
-
-O site é construído como um único arquivo HTML autossuficiente:
-
-- HTML5 semântico
-- CSS3 inline (variáveis CSS, layout responsivo, animações com @keyframes)
-- JavaScript vanilla (sem frameworks)
-- Fontes: Anton, Inter e JetBrains Mono via Google Fonts
-- Imagens e ícones embutidos como Data URIs (base64), sem dependências externas de imagem
+| Camada | Tecnologia |
+|---|---|
+| Estrutura | HTML5 semântico |
+| Estilo | CSS3 inline — variáveis, grid, flexbox, animações com `@keyframes` |
+| Comportamento | JavaScript vanilla (sem frameworks) |
+| Tipografia | Google Fonts — Anton, Inter e JetBrains Mono |
+| Imagens/ícones | Data URIs (base64) embutidos — zero dependências externas |
 
 ---
 
-## Como rodar
+## 🚀 Como rodar
 
-Não há instalação nem build. Basta abrir o arquivo no navegador:
+Não há instalação, não há build. Basta abrir o arquivo no navegador:
 
 ```bash
+# macOS / Linux
 open index.html
+
+# Windows
+start index.html
 ```
 
 Ou arraste o arquivo `index.html` para qualquer navegador moderno (Chrome, Firefox, Edge, Safari).
 
-Se preferir servir via HTTP local para testar links e caminhos:
+Se preferir servir via HTTP local (útil para testar links e caminhos):
 
 ```bash
 python -m http.server 8000
@@ -65,7 +71,7 @@ python -m http.server 8000
 
 ---
 
-## Estrutura
+## 📁 Estrutura do projeto
 
 ```text
 gorilla-king-barber/
@@ -74,9 +80,21 @@ gorilla-king-barber/
 
 ---
 
-## Como contribuir
+## 🎨 Personalização
 
-1. Faça um fork do repositório
+Quer adaptar para outra barbearia ou outro estilo? Os pontos principais estão no próprio `index.html`:
+
+- **Cores e variáveis** — edite o bloco `:root { ... }` no `<style>`
+- **Textos e seções** — edite diretamente no HTML
+- **Serviços** — adicione ou remova cards dentro de `.service-grid`
+- **Imagens** — substitua os Data URIs por arquivos locais em uma pasta `img/` e ajuste os `src`
+- **Agendamento** — troque o link da InBarber e do WhatsApp pelos seus
+
+---
+
+## 🤝 Como contribuir
+
+1. Faça um fork deste repositório
 2. Crie uma branch: `git checkout -b minha-melhoria`
 3. Faça suas alterações e commit: `git commit -m "feat: descrição da mudança"`
 4. Envie: `git push origin minha-melhoria`
@@ -86,13 +104,17 @@ Sugestões de novos serviços, ajustes na galeria ou melhorias no layout são be
 
 ---
 
-## Contato
+## 📄 Licença
 
-- WhatsApp: +55 85 99289-4175
-- Instagram: [@gorila.barber](https://instagram.com/gorila.barber)
-- Agendamento: chat da InBarber (link no site)
-- Endereço: Av. Presidente Castelo Branco, 2794 — Pirambu, Fortaleza, CE
+Este projeto está sob a licença **MIT**. Consulte o arquivo `LICENSE` para mais detalhes.
 
 ---
 
-Feito com atitude por Gorilla King Barber Club. Corte com força. Estilo com presença.
+## 👤 Autor
+
+Desenvolvido por **[Seu Nome]** — [seu-email@exemplo.com](mailto:seu-email@exemplo.com)  
+Instagram: [@seu-perfil](https://instagram.com/seu-perfil)
+
+---
+
+Feito com atitude. Corte com força. Estilo com presença. 🦍👑
